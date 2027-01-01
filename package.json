@@ -20,12 +20,12 @@
   "dependencies": {
     "@screenly/edge-apps": "^26.8.0",
     "panic-overlay": "^1.0.51",
-    "powerbi-client": "^2.24.1"
+    "powerbi-client": "^2.26.0"
   },
   "devDependencies": {
     "@happy-dom/global-registrator": "^21.0.4",
-    "@types/bun": "^1.4.5",
-    "prettier": "^3.10.1",
+    "@types/bun": "^1.5.0",
+    "prettier": "^3.10.3",
     "typescript": "^6.0.3"
   }
 }
